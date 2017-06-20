@@ -24,3 +24,5 @@ Sorting is also used for the EyeDiff cache. The most popular matches are arrange
 ## XMLRPC
 
 EyeDiff uses XMLRPC for team collaboration. It's pretty simple, there is a server, and each team member may use the client to ask the server to identify their own images.
+
+There is also a reporting feature for the XMLRPC client. You can find it in bin/view_report, which will spawn a web server and a browser, and you will see your matches and notes from there.
