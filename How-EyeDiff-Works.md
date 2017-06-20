@@ -2,6 +2,8 @@ EyeDiff is a tool that allows you to identify as many similar images as possible
 
 ## Diffing Methods
 
+EyeDiff currently uses these two ways to identify a target:
+
 1. MD5 matching - If the two images match exactly, then obviously it's a match. This is default because it's fast.
 2. Pixel matching - If the two images look kind of similar, then the tool may consider them a match. For example, say you have two screenshots for google.com: the challenge is that Google sometimes changes their logo, in that case the images won't match by MD5, but pixel matching may be able to. However, pixel matching is much slower.
 
