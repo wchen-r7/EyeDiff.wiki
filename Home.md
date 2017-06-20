@@ -1,1 +1,4 @@
-Hello
+* How EyeDiff Works
+* How to build the EyeDiff database locally
+* How to add a new reference to the EyeDiff database remotely
+* How to use EyeDiff in a team environment
