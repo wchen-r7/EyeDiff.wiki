@@ -2,10 +2,11 @@ EyeDiff is a tool that allows you to identify as many similar images as possible
 
 ## Diffing Methods
 
-EyeDiff currently uses these two ways to identify a target:
+EyeDiff mainly uses three main ways to identify a target:
 
-1. MD5 matching - If the two images match exactly, then obviously it's a match. This is default because it's fast.
-2. Pixel matching - If the two images look kind of similar, then the tool may consider them a match. For example, say you have two screenshots for google.com: the challenge is that Google sometimes changes their logo, in that case the images won't match by MD5, but pixel matching may be able to. Note, pixel matching is much slower.
+* MD5 Matching - If the two images match exactly, then obviously it's a match. This is default because it's fast. MD5 matching is also used to filter out known images that never match anything against the database.
+* CIE76 Color Difference - CIE76 is a basic formula for comparing color differences between two images. This is the formula: ![CIE76](https://wikimedia.org/api/rest_v1/media/math/render/svg/9452dc1872bffcc360663245e22ca32d5a84f3c1)
+* Histogram Difference - This is used to compare the frequency of each unique pixel.
 
 ## Database
 
@@ -17,9 +18,7 @@ Each sub-directory might also contain a text file called "notes.txt". This file 
 
 ## Caching
 
-Because pixel matching is a slow process and takes up a lot of space due to initialization (a process to turn an image into a ChunkyPNG object), caching was used to make up for this performance loss. The EyeDiff cache will store all the references in memory, and have the first 20 initialized by default.
-
-Sorting is also used for the EyeDiff cache. The most popular matches are arranged first, that way EyeDiff is more likely to find a match more quickly due to the popularity of the target.
+For performance reasons, caching is used to track reference data, such as image paths popularity, exceptions. Sorting is also used for the EyeDiff cache. The most popular matches are arranged first, that way EyeDiff is more likely to find a match more quickly due to the popularity of the target.
 
 ## XMLRPC
 
