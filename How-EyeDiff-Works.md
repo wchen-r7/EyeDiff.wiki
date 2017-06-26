@@ -2,7 +2,7 @@ EyeDiff is an experimental tool that allows you to identify as many similar scre
 
 ## Diffing Methods
 
-Image comparison is super difficult, and my methods are nowhere perfect. You will most likely to have false positives, false negatives, and you may even feel it's super slow.
+Image comparison is super difficult, and my methods are nowhere near perfect. You will most likely to have false positives, false negatives, and you may even feel it's super slow.
 
 To be able to compare images, I used these approaches to determine if two screenshots are similar or not:
 
