@@ -1,8 +1,10 @@
-EyeDiff is a tool that allows you to identify as many similar images as possible using a database. Originally, I made this tool as an experiment to help our pentesters to automatically find potentially hackable targets from EyeWitness screenshot results.
+EyeDiff is an experimental tool that allows you to identify as many similar screenshots as possible using a database. Originally, I made this tool as an experiment to help our pentesters to automatically find potentially hackable targets from EyeWitness screenshot results.
 
 ## Diffing Methods
 
-EyeDiff mainly uses three main ways to identify a target:
+Image comparison is super difficult, and my methods are nowhere perfect. You will most likely to have false positives, false negatives, and you may even feel it's super slow.
+
+To be able to compare images, I used these approaches to determine if two screenshots are similar or not:
 
 * MD5 Matching - If the two images match exactly, then obviously it's a match. This is default because it's fast. MD5 matching is also used to filter out known images that never match anything against the database.
 * CIE76 Color Difference - CIE76 is a basic formula for comparing color differences between two images. This is the formula: ![CIE76](https://wikimedia.org/api/rest_v1/media/math/render/svg/9452dc1872bffcc360663245e22ca32d5a84f3c1)
