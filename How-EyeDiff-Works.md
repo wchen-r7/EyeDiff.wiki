@@ -6,7 +6,7 @@ Image comparison is super difficult, and my methods are nowhere near perfect. Yo
 
 To be able to compare images, I used these approaches to determine if two screenshots are similar or not:
 
-* MD5 Matching - If the two images match exactly, then obviously it's a match. This is default because it's fast. MD5 matching is also used to filter out known images that never match anything against the database.
+* MD5 Matching - If the two images match exactly, then obviously it's a match. This is default because it's fast. MD5 matching is also used to filter out known images that never match anything, or known matching images.
 * CIE76 Color Difference - CIE76 is a basic formula for comparing color differences between two images. This is the formula: ![CIE76](https://wikimedia.org/api/rest_v1/media/math/render/svg/9452dc1872bffcc360663245e22ca32d5a84f3c1)
 * Histogram Difference - This is used to compare the frequency of each unique pixel.
 
