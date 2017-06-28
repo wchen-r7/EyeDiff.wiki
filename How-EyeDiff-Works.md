@@ -24,6 +24,8 @@ For performance reasons, caching is used to prioritize and track references.
 
 Things that are tracked include image paths, popularity, and hashes. Sorting is also used, that way most popular matches are arranged first, which means EyeDiff is more likely to find a match more quickly due to the popularity of the target.
 
+While developing this tool, if I ran more than 4000 screenshots against 3 target references, it would take days to complete analyzing everything. Using caching, the tool was able to finish in half a day in the first run. If I ran the same 4000 screenshots again, it only took about 7 minutes.
+
 ## XMLRPC
 
 EyeDiff uses XMLRPC for team collaboration. It's pretty simple, there is a server, and each team member may use the client to ask the server to identify their own images.
