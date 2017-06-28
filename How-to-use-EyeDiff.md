@@ -2,7 +2,7 @@ The most important pieces of EyeDiff is the server and the client, which communi
 
 To start using EyeDiff, first off you should build up the references directory. This is explained in this [page](https://github.com/wchen-r7/EyeDiff/wiki/How-to-build-the-EyeDiff-database-locally)
 
-After building your directory, start the server:
+After building your directory, ```cd``` to the bin directory, and start the server:
 
 ```
 ruby server.rb
