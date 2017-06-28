@@ -22,7 +22,7 @@ Each sub-directory might also contain a text file called "notes.txt". This file 
 
 For performance reasons, caching is used to prioritize and track references.
 
-Things that are tracked include image paths, popularity, and exceptions. Sorting is also used, that way most popular matches are arranged first, which means EyeDiff is more likely to find a match more quickly due to the popularity of the target.
+Things that are tracked include image paths, popularity, and hashes. Sorting is also used, that way most popular matches are arranged first, which means EyeDiff is more likely to find a match more quickly due to the popularity of the target.
 
 ## XMLRPC
 
