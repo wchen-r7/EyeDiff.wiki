@@ -1,4 +1,4 @@
-EyeDiff is not perfect, and sometimes you will run into false positives. If you see one, you can report it to the EyeDiff server, so that it gets added to the black list.
+EyeDiff is not perfect, and sometimes you will get false positives. If you see one, you can report it to the EyeDiff server, so that it gets added to the black list.
 
 To do so, you should be able to see that on your report page (run view_report.sh), each image comes with an MD5 hash. Copy this hash, and run the client tool like this:
 
