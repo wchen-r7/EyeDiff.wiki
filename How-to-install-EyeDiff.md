@@ -18,6 +18,11 @@ Step 3:
 rvm install ruby-2.3.1
 ```
 
+Step 4:
+
+```
+gem install bundler
+```
 
 And finally, in your terminal, do:
 
